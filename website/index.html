@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buddha Driving Center — Latikoili, Surkhet</title>
+    <meta
+      name="description"
+      content="Buddha Driving Center in Latikoili, Surkhet, Nepal. Demo website for driving training enquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <p class="demo-banner">
+      Demo website — text in [brackets] is a placeholder. Replace it with real
+      business details before publishing.
+    </p>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="#home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" />
+              <circle cx="16" cy="16" r="3.2" fill="currentColor" />
+              <path
+                d="M16 19.2V27M7.2 13.2 13.4 16.2M24.8 13.2 18.6 16.2"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span>
+            <span class="logo-name">Buddha Driving Center</span>
+            <span class="logo-place">Latikoili, Surkhet, Nepal</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#courses">Courses</a>
+          <a href="#why-us">Why us</a>
+          <a href="#about">About</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn-primary header-call" type="button" data-action="call">
+            Call Now
+          </button>
+          <button
+            class="menu-btn"
+            id="menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+      <nav class="wrap mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <a href="#courses">Courses</a>
+        <a href="#why-us">Why us</a>
+        <a href="#about">About</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-primary" type="button" data-action="call">Call Now</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <img
+          src="images/hero.jpg"
+          alt="Winding road through green hills at sunset. Decorative image, not a photo of this driving center."
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="wrap hero-content">
+          <p class="eyebrow">Latikoili, Surkhet, Nepal</p>
+          <h1>Learn to drive safely and confidently</h1>
+          <p class="hero-lead">
+            <span class="ph">[SHORT DESCRIPTION — replace with a brief introduction to Buddha Driving Center.]</span>
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-action="call">Call Now</button>
+            <button class="btn btn-outline btn-lg" type="button" data-action="directions">Get Directions</button>
+            <button class="btn btn-secondary btn-lg" type="button" data-action="enquire">Enquire Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="courses">
+        <div class="wrap">
+          <p class="kicker">Training</p>
+          <h2>Courses</h2>
+          <p class="lede">
+            Courses are placed here
+            Place accordingly
+          </p>
+          <div class="cards-3">
+            <article class="card">
+              <img
+                src="images/course-motorcycle.jpg"
+                alt="Motorcycle on a quiet road. Decorative image, not a photo of this driving center."
+              />
+              <div class="card-body">
+                <h3><span class="ph">[MOTORCYCLE TRAINING]</span></h3>
+                <p><span class="ph">[SHORT DESCRIPTION — replace with what this course covers.]</span></p>
+                <div class="meta">
+                  <div>
+                    <span>Duration</span>
+                    <strong class="ph">[DURATION]</strong>
+                  </div>
+                  <div>
+                    <span>Price</span>
+                    <strong class="ph">[PRICE]</strong>
+                  </div>
+                </div>
+                <button class="btn btn-primary" type="button" data-action="enquire" data-course="[MOTORCYCLE TRAINING]">
+                  Enquire
+                </button>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/course-car.jpg"
+                alt="Car on a quiet road. Decorative image, not a photo of this driving center."
+              />
+              <div class="card-body">
+                <h3><span class="ph">[CAR TRAINING]</span></h3>
+                <p><span class="ph">[SHORT DESCRIPTION — replace with what this course covers.]</span></p>
+                <div class="meta">
+                  <div>
+                    <span>Duration</span>
+                    <strong class="ph">[DURATION]</strong>
+                  </div>
+                  <div>
+                    <span>Price</span>
+                    <strong class="ph">[PRICE]</strong>
+                  </div>
+                </div>
+                <button class="btn btn-primary" type="button" data-action="enquire" data-course="[CAR TRAINING]">
+                  Enquire
+                </button>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/hero.jpg"
+                alt="A quiet hill road. Decorative image, not a photo of this driving center."
+              />
+              <div class="card-body">
+                <h3><span class="ph">[OTHER TRAINING]</span></h3>
+                <p>
+                  <span class="ph">[SHORT DESCRIPTION — replace with any additional course only if the center actually offers it.]</span>
+                </p>
+                <div class="meta">
+                  <div>
+                    <span>Duration</span>
+                    <strong class="ph">[DURATION]</strong>
+                  </div>
+                  <div>
+                    <span>Price</span>
+                    <strong class="ph">[PRICE]</strong>
+                  </div>
+                </div>
+                <button class="btn btn-primary" type="button" data-action="enquire" data-course="[OTHER TRAINING]">
+                  Enquire
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="why-us">
+        <div class="wrap">
+          <p class="kicker">Placeholder advantages</p>
+          <h2>Why choose us</h2>
+          <p class="lede">
+            Place anything to choose them
+            
+          </p>
+          <div class="cards-2">
+            <article class="feature">
+              <div class="icon-box" aria-hidden="true">1</div>
+              <h3><span class="ph">[EXPERIENCED INSTRUCTORS]</span></h3>
+              <p><span class="ph">[Replace with a verified note about instructors, only if accurate.]</span></p>
+            </article>
+            <article class="feature">
+              <div class="icon-box" aria-hidden="true">2</div>
+              <h3><span class="ph">[FLEXIBLE TRAINING]</span></h3>
+              <p><span class="ph">[Replace with a verified note about scheduling, only if accurate.]</span></p>
+            </article>
+            <article class="feature">
+              <div class="icon-box" aria-hidden="true">3</div>
+              <h3><span class="ph">[SAFE TRAINING ENVIRONMENT]</span></h3>
+              <p><span class="ph">[Replace with a verified note about how training is kept safe, only if accurate.]</span></p>
+            </article>
+            <article class="feature">
+              <div class="icon-box" aria-hidden="true">4</div>
+              <h3><span class="ph">[OTHER ADVANTAGE]</span></h3>
+              <p><span class="ph">[Replace with another real reason to choose this center, or remove this card.]</span></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap split">
+          <img
+            src="images/about.jpg"
+            alt="Steering wheel and dashboard in morning light. Decorative image, not a photo of this driving center."
+          />
+          <div>
+            <p class="kicker">About</p>
+            <h2>Buddha Driving Center</h2>
+            <p class="lede">
+              Buddha Driving Center is a driving training center in Latikoili,
+              Surkhet, Nepal. The purpose of this page is to help people nearby
+              find the center, understand what training may be available, and
+              get in touch.
+            </p>
+            <p class="lede">
+              <span class="ph">[ABOUT TEXT — replace with a short explanation of the driving center, who it serves, and what learners can expect.]</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="location">
+        <div class="wrap split">
+          <img
+            src="images/location.jpg"
+            alt="Hill-town landscape. Illustrative only — not a verified photo of the driving center."
+          />
+          <div>
+            <p class="kicker">Find us</p>
+            <h2>Location</h2>
+            <p class="location-row">Latikoili, Surkhet, Nepal</p>
+            <p class="lede">
+              The map button opens a Google search for this town. Replace the
+              maps URL in <code>script.js</code> with the exact location link
+              when you have it. Coordinates have not been added.
+            </p>
+            <p>
+              <button class="btn btn-primary btn-lg" type="button" data-action="directions">
+                Get Directions
+              </button>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap split contact-grid">
+          <div>
+            <p class="kicker">Contact</p>
+            <h2>Get in touch</h2>
+            <p class="lede">
+              Replace the placeholders below with the center’s real contact
+              details. Buttons stay ready — they will call, message, or email
+              once real values are added.
+            </p>
+            <ul class="contact-list">
+              <li class="contact-row">
+                <div>
+                  <small>Phone</small>
+                  <strong class="ph">[PHONE NUMBER]</strong>
+                </div>
+                <button class="btn btn-secondary" type="button" data-action="call">Call Now</button>
+              </li>
+              <li class="contact-row">
+                <div>
+                  <small>WhatsApp / Viber</small>
+                  <strong class="ph">[NUMBER IF AVAILABLE]</strong>
+                </div>
+                <button class="btn btn-secondary" type="button" data-action="whatsapp">Message</button>
+              </li>
+              <li class="contact-row">
+                <div>
+                  <small>Email</small>
+                  <strong class="ph">[EMAIL IF AVAILABLE]</strong>
+                </div>
+                <button class="btn btn-secondary" type="button" data-action="email">Email</button>
+              </li>
+              <li class="contact-row">
+                <div>
+                  <small>Opening hours</small>
+                  <strong class="ph">[OPENING HOURS]</strong>
+                </div>
+              </li>
+              <li class="contact-row">
+                <div>
+                  <small>Location</small>
+                  <strong>Latikoili, Surkhet, Nepal</strong>
+                </div>
+                <button class="btn btn-secondary" type="button" data-action="directions">Get Directions</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="form-card" id="enquire">
+            <h3>Enquire</h3>
+            <p class="lede">
+              This form does not send data to a server. Use it to collect the
+              questions you want, then connect it to a form service or WhatsApp.
+            </p>
+            <!--
+              FORM BACKEND: later, set form action to a Formspree URL
+              or send the fields to email / WhatsApp from script.js.
+            -->
+            <form id="enquiry-form">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your phone number" />
+              </div>
+              <div class="field">
+                <label for="course">Training / course interested in</label>
+                <select id="course" name="course" required>
+                  <option value="" disabled selected>Select a course</option>
+                  <option value="[MOTORCYCLE TRAINING]">[MOTORCYCLE TRAINING]</option>
+                  <option value="[CAR TRAINING]">[CAR TRAINING]</option>
+                  <option value="[OTHER TRAINING]">[OTHER TRAINING]</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="When would you like to start? Any questions?"></textarea>
+              </div>
+              <p>
+                <button class="btn btn-primary btn-lg" type="submit" style="width: 100%; margin-top: 1rem">
+                  Submit enquiry
+                </button>
+              </p>
+            </form>
+            <div class="success hidden" id="enquiry-success">
+              <p><strong>Enquiry ready</strong></p>
+              <p>Name: <span id="out-name"></span></p>
+              <p>Phone: <span id="out-phone"></span></p>
+              <p>Course: <span id="out-course"></span></p>
+              <p>Message: <span id="out-message"></span></p>
+              <p>
+                <button class="btn btn-primary" type="button" id="send-whatsapp">Send via WhatsApp</button>
+                <button class="btn btn-secondary" type="button" id="edit-enquiry">Edit enquiry</button>
+              </p>
+            </div>
+            <p class="form-note" id="form-notice">
+              Later: set the form action to a Formspree URL, or send the fields
+              to WhatsApp / email from script.js.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="logo" href="#home">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" />
+                <circle cx="16" cy="16" r="3.2" fill="currentColor" />
+              </svg>
+            </span>
+            <span>
+              <span class="logo-name">Buddha Driving Center</span>
+              <span class="logo-place">Latikoili, Surkhet, Nepal</span>
+            </span>
+          </a>
+          <p>
+            Driving training in Latikoili, Surkhet, Nepal. This page is a demo —
+            confirm every detail before sharing it as the official website.
+          </p>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <p>Latikoili, Surkhet, Nepal</p>
+          <p>Hours: <span class="ph">[OPENING HOURS]</span></p>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <ul>
+            <li>Phone: <span class="ph">[PHONE NUMBER]</span></li>
+            <li>WhatsApp/Viber: <span class="ph">[NUMBER IF AVAILABLE]</span></li>
+            <li>Email: <span class="ph">[EMAIL IF AVAILABLE]</span></li>
+            <li>Facebook: <span class="ph">[FACEBOOK URL]</span></li>
+            <li>Instagram: <span class="ph">[INSTAGRAM URL]</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap legal">
+        © Buddha Driving Center. Demo website — not a complete or verified listing of services.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
